@@ -15,7 +15,7 @@
 # limitations under the License.
 #
 *.bak
-*.db
+
 *.pyc
 *.sqllite
 *.swp

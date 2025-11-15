@@ -30,6 +30,7 @@ x-superset-volumes:
   - ./docker:/app/docker
   - ./superset-core:/app/superset-core
   - superset_home:/app/superset_home
+  - ./databases:/app/databases
 
 services:
   redis:
